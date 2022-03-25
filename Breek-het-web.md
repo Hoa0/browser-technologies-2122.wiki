@@ -1,0 +1,1 @@
+Features: Afbeeldingen uitzetten & Cookies niet accepteren
