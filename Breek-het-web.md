@@ -1,1 +1,47 @@
-Features: Afbeeldingen uitzetten & Cookies niet accepteren
+# Opdracht 2: breek het web
+
+Voor deze opdracht heb ik de website van supermarktketen [Dekamarkt](https://www.dekamarkt.nl) onderzocht. 
+
+## Testen - afbeeldingen uitzetten
+Feature: afbeeldingen uitzetten <br />
+**Hoe zet je de afbeeldingen uit in Chrome?**
+1.	Navigeer rechtsboven aan en klik op de 3 puntjes <br />
+<img src="https://github.com/Hoa0/browser-technologies-2122/blob/main/static/images/chrome1.png" width="300">
+
+2.	Ga dan naar instellingen toe
+3.	Vervolgens “Privacy en beveiliging” en klikt dan op “site-instellingen”
+4.	Helemaal beneden zie je “Afbeeldingen” optie staan
+5.	Onder het kopje standaardgedrag, kan je de afbeeldingen aan- of uitzetten
+<img src="https://github.com/Hoa0/browser-technologies-2122/blob/main/static/images/chrome2.png" width="600">
+
+**Hoe zet je de afbeeldingen uit in Safari?** <br />
+<img src="https://github.com/Hoa0/browser-technologies-2122/blob/main/static/images/safari-afb1.png" width="500">
+
+## Problemen
+Welke problemen worden er veroorzaakt? <br />
+Bij het uitschakelen van afbeeldingen op de website van [Dekamarkt](https://www.dekamarkt.nl) 
+
+Afbeeldingen uitschakelen op **Chrome**
+- Afbeeldingen op de website van Dekamarkt worden niet meer getoond
+- pagina laadt traag 
+
+**Voorbeeld uitschakelen - Chrome** <br />
+<img src="https://github.com/Hoa0/browser-technologies-2122/blob/main/static/images/chrome-deka1.png" width="600">
+
+Afbeeldingen uitschakelen op **Safari**
+- Afbeeldingen op de website van Dekamarkt worden niet meer getoond
+- pagina laadt traag, ook bij het tonen van alt tekst van afbeeldingen en prijzen (dit gebeurde niet op Chrome). 
+
+**Voorbeeld uitschakelen - Safari** <br />
+<img src="https://github.com/Hoa0/browser-technologies-2122/blob/main/static/images/safari-deka1.png" width="600">
+
+**Andere problemen**
+- website waarbij veel afbeeldingen worden gebruikt, kunnen ervoor zorgen dat je website langer over doet met het weergeven van je website.
+- Mensen met een trage internetverbinding kunnen problemen krijgen bij het laden van afbeeldingen op websites of worden vervolgens helemaal niet getoond.
+-Mogelijke oplossingen voor hierboven is om, foto’s verkleinen zodat de resolutie waarden lager worden.
+
+**Probleem verhelpen**
+- Geen
+
+
+
