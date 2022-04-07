@@ -43,6 +43,21 @@ Afbeeldingen uitschakelen op **Safari**
 **Probleem verhelpen**
 - Geen
 
+## Cookies
+Bezochte website: [Hema](https://www.hema.nl )
+Wanneer de gebruiker voor het eerst op de website terecht komt, krijgt de gebruiker gelijk een cookie statement pop-up te zien waarbij er gelijk gevraagd wordt of je het wil accepteren of wilt aanpassen.
+
+>Persoonlijk cookie-pakket
+Hierin worden de noodzakelijke, analytische en marketing cookies geplaatst. Hiermee ga je akkoord dat we met cookies en vergelijkbare technieken jouw gedrag binnen de HEMA websites volgen en gebruiken om je binnen en buiten de HEMA websites advertenties te tonen die aansluiten op jouw voorkeuren.
+
+>hema gebruikt verschillende cookies zoals, jouw voorkeuren (taal, locatie en heet gewenste aantal resultaten tonen worden opgeslagen), browser instellingen worden opgeslagen, inlog gegevens opslaan, hema betalingen, problemen die zich voordoen op de website zelf bv verkeerd ingelogd.
+
+**Cookie problemen - Hema **
+- Het is niet mogelijk om voor deze cookies af te melden
+- Hema maakt gebruik van analystics cookies
+- Als gebruiker kan je cookies instellen, je hebt de optie persoonlijk cookie-pakket of standaard cookie-pakket
+- Het is niet mogelijk om cookies te weigeren
+
 # Bronnen
 [Dekamarkt](https://www.dekamarkt.nl) <br />
 10 things to know about images in web design:
