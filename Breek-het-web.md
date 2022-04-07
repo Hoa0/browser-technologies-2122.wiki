@@ -44,7 +44,7 @@ Afbeeldingen uitschakelen op **Safari**
 - Geen
 
 # Bronnen
-[Dekamarkt](https://www.dekamarkt.nl) 
+[Dekamarkt](https://www.dekamarkt.nl) <br />
 10 things to know about images in web design:
 https://www.getfeedback.com/resources/ux/10-things-to-know-about-images-in-web-design/ 
 
